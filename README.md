@@ -1,4 +1,5 @@
-# Java Mini Projects
+# Java Mini Applications
+
 
 Five console-based Java applications, built to practise programming fundamentals and problem solving.
 
